@@ -28,7 +28,7 @@
 <span class="hm-kick">{first-name}さん、これが最後のご案内です。次の審査のために</span>
 <h1>次の審査を、落ち着いて迎えるための4週間</h1>
 <p class="hm-sub">審査の日は、思ったより早くやってきます。何から練習すればいいのか、当日は何を持っていけばいいのか、緊張したらどうするか。準備の順番が分からないまま、前日に慌てて形を何度も通す人は少なくありません。このパックには、審査の流れと見られる5つの点、4週間プラン、2週間前・前日・当日のチェックリスト、よくある間違い10と直し方が入っています。さらに、当日のチェックリストと、型の自己採点シートもついています。</p>
-<img class="hm-img" src="https://recursos-pdf-hub.github.io/entregas-8/karate-jp-pp/img/oto3.jpg" alt="自信がつく昇級・昇段審査ガイド™">
+<img class="hm-img" src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/b4a4d950-4ad8-4afd-9767-c44b1c32460d/1796753988628_kj-oto3-08fb7f8a.jpg" alt="自信がつく昇級・昇段審査ガイド™">
 <div class="hm-box"><span class="hm-name">自信がつく昇級・昇段審査ガイド™</span><ul><li>本編 自信がつく昇級・昇段審査ガイド™：審査の流れと見られる5つの点、基本・形・組手の準備、4週間プラン、チェックリスト、よくある間違い10と直し方（15ページ）</li><li>特典1：審査当日のチェックリスト（持ち物・当日の流れ）（4ページ）</li><li>特典2：型の自己採点シート（10項目・指定形と得意形）（6ページ）</li><li>規定は団体によって異なります。所属団体の要項に合わせて使える、一般的な準備の方法です</li></ul></div>
 <p class="hm-price"><s>{compare}</s> → <b>{price}</b></p>
 <p class="hm-cierre">審査の日は、必ずやってきます。そのとき、4週間の準備を終えて臨むのか、前日に慌てて形を通すのか、それだけの違いです。</p>

@@ -28,7 +28,7 @@
 <span class="hm-kick">{first-name}さん、先に進む前に、少しだけお待ちください</span>
 <h1>今だけ半額でお渡しします。このオファーはこのページだけです</h1>
 <p class="hm-sub">予定外だったことは承知しています。ただ、稽古プランがないと、いちばん時間のかかる作業はそのまま残ります。毎回の稽古の前に、時間割と内容を白紙から組み立てる作業です。そこで、今回だけ、半額でご提供します。</p>
-<img class="hm-img" src="https://recursos-pdf-hub.github.io/entregas-8/karate-jp-pp/img/oto1.jpg" alt="そのまま使える空手の稽古プラン48™">
+<img class="hm-img" src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/b4a4d950-4ad8-4afd-9767-c44b1c32460d/1796753976210_kj-oto1-d8772a68.jpg" alt="そのまま使える空手の稽古プラン48™">
 <div class="hm-box"><span class="hm-tag">−50%</span><span class="hm-name">そのまま使える空手の稽古プラン48™</span><ul><li>本編 そのまま使える空手の稽古プラン48™：一般部24・少年部24、60分と90分の稽古プラン。前屈立ちと追い突きから、平安五段、抜塞大、観空大、審査前の総まとめまで（53ページ）</li><li>毎回、ねらい・準備運動・基本・形・組手・整理運動の分単位の時間割と、指導のポイント、最後に伝えるひとこと</li><li>特典1：印刷してそのまま使える出席表（月ごと・年間）（6ページ）</li><li>特典2：稽古プランのテンプレート（記入例つき）（7ページ）</li></ul></div>
 <p class="hm-price"><s>{compare}</s> → <b>{price}</b></p>
 <p class="hm-line">この価格が表示されるのは一度だけです。このページを閉じると、二度と表示されません。</p>

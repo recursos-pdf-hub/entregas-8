@@ -28,7 +28,7 @@
 <span class="hm-kick">{first-name}さん、シートを開く前に、もうひとつだけ</span>
 <h1>型の動きが分かった。次は、その動きを「どう使うか」を</h1>
 <p class="hm-sub">型を何度も演武していると、ある日ふと疑問がわきます。「この受けは、どんな攻撃を受けているのだろう」。分解を知ると、受けの角度、立ち方の向き、極めの位置に理由が生まれ、型そのものが変わります。このパックには、平安5・鉄騎3・上級型18、26の型それぞれに3つの分解、全78が入っています。どの分解も、想定する攻撃、3つの手順、安全のポイントの順番です。さらに、ひとり稽古からペア練習まで進める8週間の練習メニューもついています。</p>
-<img class="hm-img" src="https://recursos-pdf-hub.github.io/entregas-8/karate-jp-pp/img/oto2.jpg" alt="型の分解アトラス26™">
+<img class="hm-img" src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/b4a4d950-4ad8-4afd-9767-c44b1c32460d/1796753982992_kj-oto2-1fc50145.jpg" alt="型の分解アトラス26™">
 <div class="hm-box"><span class="hm-name">型の分解アトラス26™</span><ul><li>本編 型の分解アトラス26™：平安5・鉄騎3・上級型18、26の型それぞれに3つの分解、全78（30ページ）</li><li>どの分解も「想定する攻撃」「3つの手順」「安全のポイント」。寸止め・ミット・スポンジ棒を使った安全な練習方法つき</li><li>特典：分解の練習メニュー（ひとり稽古からペア練習まで・8週間）（7ページ）</li><li>松濤館の型の動きに沿った解釈の一例です。解釈は流派・団体により異なります</li></ul></div>
 <p class="hm-price"><s>{compare}</s> → <b>{price}</b></p>
 <p class="hm-cierre">1か月後には、型の一つひとつの動きに相手が見えるようになっているか、同じ型を、意味を知らないまま繰り返しているか、です。</p>
