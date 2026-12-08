@@ -1,0 +1,40 @@
+<div id="hm" lang="ja">
+<style>
+#hm{max-width:520px;margin:0 auto;padding:20px 14px 30px;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",Meiryo,sans-serif;text-align:center;background:#FFFDF9;color:#34312D;box-sizing:border-box;overflow-wrap:anywhere;word-break:normal;line-break:strict}
+#hm *{box-sizing:border-box;font-style:normal}
+#hm .hm-kick{display:inline-block;background:#1C1B1A;color:#fff;font-size:12.5px;font-weight:800;letter-spacing:.02em;line-height:1.5;padding:7px 13px;border-radius:16px;margin:0 0 12px}
+#hm h1{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",Meiryo,sans-serif;font-size:22px;line-height:1.5;margin:0 0 10px;color:#1C1B1A;font-weight:900}
+#hm .hm-sub{font-size:15px;line-height:1.85;margin:0 0 18px;color:#6B655C;text-align:left}
+#hm .hm-img{display:block;width:100%;max-width:340px;height:auto;margin:0 auto 14px;border-radius:14px}
+#hm .hm-box{background:#FFFFFF;border:1px solid #E5DCCB;border-top:5px solid #B23A27;border-radius:16px;padding:18px 14px 14px;margin:0 0 16px;box-shadow:0 6px 22px rgba(28,27,26,.10);position:relative}
+#hm .hm-tag{position:absolute;top:-15px;right:12px;background:#B23A27;color:#fff;font-weight:900;font-size:13px;padding:6px 11px;border-radius:10px;transform:rotate(3deg);box-shadow:0 3px 8px rgba(0,0,0,.15)}
+#hm .hm-name{display:block;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",Meiryo,sans-serif;font-weight:900;font-size:18px;line-height:1.5;color:#1C1B1A;margin:4px 0 4px}
+#hm ul{list-style:none;padding:0;margin:10px 0 0;text-align:left}
+#hm li{font-size:14px;line-height:1.7;padding:8px 0 8px 26px;border-top:1px solid #E5DCCB;position:relative}
+#hm li:before{content:'✓';position:absolute;left:4px;top:8px;color:#5F7F52;font-weight:800}
+#hm .hm-price{font-size:18px;margin:6px 0 4px;color:#6B655C}
+#hm .hm-price s{opacity:.75}
+#hm .hm-price b{font-size:30px;color:#B23A27;font-weight:800}
+#hm .hm-line{font-size:14px;line-height:1.7;margin:0 0 10px;color:#6B655C}
+#hm .hm-cierre{font-size:14.5px;line-height:1.8;color:#34312D;background:#F4EEE3;border-left:4px solid #5F7F52;border-radius:12px;padding:12px 14px;margin:0 0 14px;text-align:left}
+#hm .hm-gar{font-size:13.5px;line-height:1.7;color:#6B655C;margin:0 0 10px}
+#hm .hm-timer{font-size:16px;font-weight:800;color:#B23A27;margin:4px 0 12px;line-height:1.5}
+#hm .hm-btn{display:block;width:100%;min-height:64px;padding:14px;margin:0 0 10px;border:0;border-radius:12px;color:#fff;font-size:16.5px;line-height:1.5;font-weight:800;cursor:pointer;font-family:inherit;word-break:normal;line-break:strict;overflow-wrap:anywhere}
+#hm .hm-si{background:linear-gradient(#C2452F,#A3331F);box-shadow:0 4px 0 #7E2716}
+#hm .hm-no{background:linear-gradient(#77706A,#6B655C);box-shadow:0 4px 0 #4A453F;font-size:14.5px}
+#hm .hm-safe{font-size:12.5px;line-height:1.7;color:#6B655C;margin:8px 0 0}
+#hm .hm-dis{font-size:11px;line-height:1.7;color:#6B655C;margin:10px 0 0;opacity:.85}
+</style>
+<span class="hm-kick">{first-name}さん、先に進む前に、少しだけお待ちください</span>
+<h1>今だけ半額でお渡しします。このオファーはこのページだけです</h1>
+<p class="hm-sub">予定外だったことは承知しています。ただ、稽古プランがないと、いちばん時間のかかる作業はそのまま残ります。毎回の稽古の前に、時間割と内容を白紙から組み立てる作業です。そこで、今回だけ、半額でご提供します。</p>
+<img class="hm-img" src="https://recursos-pdf-hub.github.io/entregas-8/karate-jp-pp/img/oto1.jpg" alt="そのまま使える空手の稽古プラン48™">
+<div class="hm-box"><span class="hm-tag">−50%</span><span class="hm-name">そのまま使える空手の稽古プラン48™</span><ul><li>本編 そのまま使える空手の稽古プラン48™：一般部24・少年部24、60分と90分の稽古プラン。前屈立ちと追い突きから、平安五段、抜塞大、観空大、審査前の総まとめまで（53ページ）</li><li>毎回、ねらい・準備運動・基本・形・組手・整理運動の分単位の時間割と、指導のポイント、最後に伝えるひとこと</li><li>特典1：印刷してそのまま使える出席表（月ごと・年間）（6ページ）</li><li>特典2：稽古プランのテンプレート（記入例つき）（7ページ）</li></ul></div>
+<p class="hm-price"><s>{compare}</s> → <b>{price}</b></p>
+<p class="hm-line">この価格が表示されるのは一度だけです。このページを閉じると、二度と表示されません。</p>
+<p class="hm-timer">このオファーの終了まで、あと {timer}</p>
+<button type="button" data-pp-accept class="hm-btn hm-si">はい、半額で購入します</button>
+<button type="button" data-pp-decline class="hm-btn hm-no">いいえ、結構です。稽古の流れは自分で考えます</button>
+<p class="hm-safe">安全なお支払い · 7日間返金保証 · すぐにアクセス · 1回払い</p>
+<p class="hm-dis">デジタル商品（PDF）· 1回払い · 空手からだマップ™は、空手の動きと解剖学を学ぶための教材です。医療上の助言ではなく、指導者の指導に代わるものではありません。いかなる空手連盟・団体とも関係のない独立した教材です。</p>
+</div>

@@ -1,0 +1,40 @@
+<div id="hm" lang="ja">
+<style>
+#hm{max-width:520px;margin:0 auto;padding:20px 14px 30px;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",Meiryo,sans-serif;text-align:center;background:#FFFDF9;color:#34312D;box-sizing:border-box;overflow-wrap:anywhere;word-break:normal;line-break:strict}
+#hm *{box-sizing:border-box;font-style:normal}
+#hm .hm-kick{display:inline-block;background:#1C1B1A;color:#fff;font-size:12.5px;font-weight:800;letter-spacing:.02em;line-height:1.5;padding:7px 13px;border-radius:16px;margin:0 0 12px}
+#hm h1{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",Meiryo,sans-serif;font-size:22px;line-height:1.5;margin:0 0 10px;color:#1C1B1A;font-weight:900}
+#hm .hm-sub{font-size:15px;line-height:1.85;margin:0 0 18px;color:#6B655C;text-align:left}
+#hm .hm-img{display:block;width:100%;max-width:340px;height:auto;margin:0 auto 14px;border-radius:14px}
+#hm .hm-box{background:#FFFFFF;border:1px solid #E5DCCB;border-top:5px solid #B23A27;border-radius:16px;padding:18px 14px 14px;margin:0 0 16px;box-shadow:0 6px 22px rgba(28,27,26,.10);position:relative}
+#hm .hm-tag{position:absolute;top:-15px;right:12px;background:#B23A27;color:#fff;font-weight:900;font-size:13px;padding:6px 11px;border-radius:10px;transform:rotate(3deg);box-shadow:0 3px 8px rgba(0,0,0,.15)}
+#hm .hm-name{display:block;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",Meiryo,sans-serif;font-weight:900;font-size:18px;line-height:1.5;color:#1C1B1A;margin:4px 0 4px}
+#hm ul{list-style:none;padding:0;margin:10px 0 0;text-align:left}
+#hm li{font-size:14px;line-height:1.7;padding:8px 0 8px 26px;border-top:1px solid #E5DCCB;position:relative}
+#hm li:before{content:'✓';position:absolute;left:4px;top:8px;color:#5F7F52;font-weight:800}
+#hm .hm-price{font-size:18px;margin:6px 0 4px;color:#6B655C}
+#hm .hm-price s{opacity:.75}
+#hm .hm-price b{font-size:30px;color:#B23A27;font-weight:800}
+#hm .hm-line{font-size:14px;line-height:1.7;margin:0 0 10px;color:#6B655C}
+#hm .hm-cierre{font-size:14.5px;line-height:1.8;color:#34312D;background:#F4EEE3;border-left:4px solid #5F7F52;border-radius:12px;padding:12px 14px;margin:0 0 14px;text-align:left}
+#hm .hm-gar{font-size:13.5px;line-height:1.7;color:#6B655C;margin:0 0 10px}
+#hm .hm-timer{font-size:16px;font-weight:800;color:#B23A27;margin:4px 0 12px;line-height:1.5}
+#hm .hm-btn{display:block;width:100%;min-height:64px;padding:14px;margin:0 0 10px;border:0;border-radius:12px;color:#fff;font-size:16.5px;line-height:1.5;font-weight:800;cursor:pointer;font-family:inherit;word-break:normal;line-break:strict;overflow-wrap:anywhere}
+#hm .hm-si{background:linear-gradient(#C2452F,#A3331F);box-shadow:0 4px 0 #7E2716}
+#hm .hm-no{background:linear-gradient(#77706A,#6B655C);box-shadow:0 4px 0 #4A453F;font-size:14.5px}
+#hm .hm-safe{font-size:12.5px;line-height:1.7;color:#6B655C;margin:8px 0 0}
+#hm .hm-dis{font-size:11px;line-height:1.7;color:#6B655C;margin:10px 0 0;opacity:.85}
+</style>
+<span class="hm-kick">{first-name}さん、これが最後のチャンスです</span>
+<h1>型の分解アトラス26™が半額に。今だけです</h1>
+<p class="hm-sub">型の順番を覚えていることと、型の動きの意味が分かることは、別のことです。その差を埋めるのが、分解を一つずつ体で確かめた回数です。お支払いは半分だけです。このオファーは二度と表示されません。</p>
+<img class="hm-img" src="https://recursos-pdf-hub.github.io/entregas-8/karate-jp-pp/img/oto2.jpg" alt="型の分解アトラス26™">
+<div class="hm-box"><span class="hm-tag">−50%</span><span class="hm-name">型の分解アトラス26™</span><ul><li>本編 型の分解アトラス26™：平安5・鉄騎3・上級型18、26の型それぞれに3つの分解、全78（30ページ）</li><li>どの分解も「想定する攻撃」「3つの手順」「安全のポイント」。寸止め・ミット・スポンジ棒を使った安全な練習方法つき</li><li>特典：分解の練習メニュー（ひとり稽古からペア練習まで・8週間）（7ページ）</li><li>松濤館の型の動きに沿った解釈の一例です。解釈は流派・団体により異なります</li></ul></div>
+<p class="hm-price"><s>{compare}</s> → <b>{price}</b></p>
+<p class="hm-line">この価格が表示されるのは一度だけです。このページを閉じると、二度と表示されません。</p>
+<p class="hm-timer">このオファーの終了まで、あと {timer}</p>
+<button type="button" data-pp-accept class="hm-btn hm-si">はい、半額で購入します</button>
+<button type="button" data-pp-decline class="hm-btn hm-no">いいえ、結構です。型の意味は自分で調べます</button>
+<p class="hm-safe">安全なお支払い · 7日間返金保証 · すぐにアクセス · 1回払い</p>
+<p class="hm-dis">デジタル商品（PDF）· 1回払い · 空手からだマップ™は、空手の動きと解剖学を学ぶための教材です。医療上の助言ではなく、指導者の指導に代わるものではありません。いかなる空手連盟・団体とも関係のない独立した教材です。</p>
+</div>
