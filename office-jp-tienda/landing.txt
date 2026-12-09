@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>かんたんOffice · Word・Excel・PowerPointを基礎から学べる 522の実践資料</title></head>
+<body>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap');
+html,body{background:#ffffff;margin:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.kof .cta{animation:none!important;transition:none}.kof .marq{animation:none!important}}
+.kof{--ink:#111826;--mut:#4b5568;--blue:#2563eb;--dark:#093da1;--red:#f0001b;--red2:#c40016;--lt1:#eaf2ff;--lt2:#f3f8ff;--line:#dbe4f3;font-family:Inter,"Noto Sans JP","Hiragino Sans","Yu Gothic",Meiryo,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.75;font-size:16px}
+.kof *{box-sizing:border-box}
+.kof,.kof *{word-break:normal;line-break:strict;overflow-wrap:anywhere}
+.kof i,.kof em{font-style:normal}
+.kof h1,.kof h2,.kof h3{margin:0 0 .45em;line-height:1.15;font-weight:800;letter-spacing:0;color:var(--ink)}
+.kof h1{font-size:38px;line-height:1.3}.kof h2{font-size:36px;text-align:center}.kof h3{font-size:19px}
+.kof .w{max-width:1120px;margin:0 auto;padding:0 20px}
+.kof section,.kof header{padding:72px 0}
+.kof .lt{background:linear-gradient(var(--lt1),var(--lt2))}
+.kof .sub{color:var(--mut);text-align:center;max-width:680px;margin:0 auto 36px;font-size:18px}
+.kof .hero{background:radial-gradient(960px 512px at 88% -12%,rgba(37,99,235,.12),rgba(37,99,235,0)),#fff;padding-top:40px}
+.kof .hgrid{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.kof .badge{display:inline-block;background:#fff1f2;color:var(--red2);border:1px solid #fecdd3;font-weight:700;font-size:13px;border-radius:999px;padding:6px 14px;margin-bottom:16px;letter-spacing:.03em}
+.kof .pill{display:inline-block;background:#dbeafe;color:var(--dark);font-weight:800;font-size:14px;border-radius:999px;padding:5px 12px;margin-bottom:12px}
+.kof .lead{color:var(--mut);font-size:18px;margin:0 0 18px}
+.kof .ticks{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:8px}
+.kof .ticks li{padding-left:30px;position:relative;font-weight:600}
+.kof .ticks li:before{content:"✓";position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;background:#dcfce7;color:#15803d;font-weight:900;font-size:13px;display:flex;align-items:center;justify-content:center}
+.kof .cta{display:inline-block;background:var(--red);color:#fff!important;text-decoration:none;font-weight:800;font-size:16px;border-radius:999px;padding:18px 30px;box-shadow:0 10px 24px rgba(240,0,27,.28);transition:transform .15s;animation:kofp 2.2s ease-in-out infinite;text-align:center}
+.kof .cta:hover{transform:translateY(-2px)}
+@keyframes kofp{0%,100%{box-shadow:0 10px 24px rgba(240,0,27,.28)}50%{box-shadow:0 10px 34px rgba(240,0,27,.5)}}
+.kof .note{font-size:14px;color:var(--mut);margin-top:12px}
+.kof .himg{width:100%;border-radius:16px;display:block}
+.kof .center{text-align:center}
+.kof .marqw{overflow:hidden;margin:0 -20px 32px;padding:8px 0}
+.kof .marq{display:flex;gap:20px;width:max-content;animation:kofm 45s linear infinite}
+.kof .marq img{width:260px;border-radius:12px;box-shadow:0 10px 28px rgba(17,24,38,.12);background:#fff;display:block}
+@keyframes kofm{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.kof .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.kof .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 4px 14px rgba(17,24,38,.05)}
+.kof .card p{margin:0;color:var(--mut);font-size:16px}
+.kof .app{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:10px;color:#fff;font-weight:900;margin-bottom:12px}
+.kof .aw{background:#2b579a}.kof .ae{background:#217346}.kof .ap{background:#d24726}
+.kof .path{margin-top:48px;text-align:center}
+.kof .steps5{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:16px}
+.kof .steps5 span{background:var(--blue);color:#fff;font-weight:800;border-radius:999px;padding:10px 18px}
+.kof .steps5 i{font-style:normal;color:var(--blue);font-weight:900;align-self:center}
+.kof .ico{font-size:28px;margin-bottom:8px;display:block}
+.kof .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.kof .col{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;border-top:6px solid var(--blue)}
+.kof .col.w1{border-top-color:#2b579a}.kof .col.e1{border-top-color:#217346}.kof .col.p1{border-top-color:#d24726}
+.kof .col b.t{display:block;font-size:15px;letter-spacing:.08em;margin-bottom:10px}
+.kof .col ul{margin:0;padding-left:18px;color:var(--mut);font-size:16px}.kof .col li{margin-bottom:6px}
+.kof .col code{display:inline-block;background:#f0fdf4;color:#166534;border-radius:6px;padding:2px 8px;font-weight:700;margin:3px 0}
+.kof .num{display:inline-block;background:#dbeafe;color:var(--dark);font-weight:800;font-size:13px;border-radius:999px;padding:4px 12px;margin-bottom:10px;letter-spacing:.06em}
+.kof .offer{background:linear-gradient(155deg,#093da1 0%,#2563eb 55%,#3b82f6 100%);color:#fff;scroll-margin-top:24px}
+.kof .offer h2,.kof .offer .sub{color:#fff}
+.kof .obox{background:#fff;color:var(--ink);border-radius:24px;max-width:560px;margin:0 auto;padding:28px;box-shadow:0 24px 60px rgba(0,0,0,.25);text-align:center}
+.kof .obox img{width:100%;border-radius:12px;margin-bottom:16px}
+.kof .once{font-weight:800;font-size:13px;letter-spacing:.1em;color:var(--mut)}
+.kof .old{text-decoration:line-through;color:#ef4444;font-size:22px;font-weight:700}
+.kof .new{font-size:60px;font-weight:900;line-height:1.05;color:var(--ink);margin:2px 0 14px}
+.kof .obox .ticks{text-align:left;max-width:380px;margin:0 auto 22px}
+.kof .obox .cta{display:block}
+.kof .seal{display:flex;gap:22px;align-items:center;max-width:760px;margin:0 auto}
+.kof .seal .b{flex:0 0 110px;height:110px;border-radius:50%;background:var(--blue);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:13px;text-align:center;line-height:1.1;box-shadow:0 0 0 6px #dbeafe}
+.kof .seal .b span{font-size:34px}
+.kof .seal h2{text-align:left}
+.kof .faq{max-width:780px;margin:0 auto}
+.kof details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 10px}
+.kof summary{cursor:pointer;font-weight:700}.kof details p{margin:10px 0 0;color:var(--mut)}
+.kof .fin .old{font-size:22px}.kof .fin .new{font-size:52px}
+.kof footer{border-top:1px solid var(--line);padding:36px 20px 48px;text-align:center;font-size:14px;color:var(--mut)}
+.kof footer b{display:block;color:var(--ink);font-size:18px;margin-bottom:8px}
+@media(max-width:900px){.kof .hgrid{grid-template-columns:1fr}.kof .g3,.kof .cols{grid-template-columns:1fr}.kof h1{font-size:31px}.kof h2{font-size:28px}}
+@media(max-width:520px){.kof section,.kof header{padding:52px 0}.kof h1{font-size:26px}.kof h2{font-size:25px}.kof .cta{display:block;padding:16px 18px;font-size:15px}.kof .marq img{width:200px}.kof .new{font-size:48px}.kof .obox{padding:20px}.kof .seal{flex-direction:column;text-align:center}.kof .seal h2{text-align:center}}
+@media(max-width:380px){.kof .w{padding:0 14px}.kof .marqw{margin-left:-14px;margin-right:-14px}.kof h1{font-size:26px}.kof h2{font-size:22px}.kof .cta{font-size:14px}.kof .new{font-size:42px}}
+</style>
+<div class="kof">
+<header class="hero"><div class="w hgrid">
+ <div>
+  <span class="badge" id="kofDate">今日だけの特別価格</span><br>
+  <span class="pill">522の実践資料</span>
+  <h1>Word・Excel・PowerPointを基礎から学べる</h1>
+  <p class="lead">図解でわかる解説、練習問題、ガイド付きの実習をひとつにまとめた、わかりやすいデジタル教材です。世界中で最も使われているOfficeソフトを、自信を持って使えるようになります。</p>
+  <ul class="ticks"><li>Word・Excel・PowerPointがPDF1冊に</li><li>ステップごとの図解でわかりやすい</li><li>練習問題で、しっかり身につく</li><li>学ぶ人にも教える人にもぴったり</li></ul>
+  <a class="cta" href="#kof-offer">かんたんOfficeを手に入れる ↓</a>
+  <p class="note">すぐにアクセス · 100%デジタル教材</p>
+ </div>
+ <div><img class="himg" src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/126e5f84-db02-4862-ba07-6f39622990cf/1796823679018_kj-mockup-de859863.webp" alt="かんたんOffice"></div>
+</div></header>
+
+<section class="lt"><div class="w">
+ <h2>教材の中身をご覧ください</h2><p class="sub">実際のページです。見やすく、図解が多く、順番に進めるだけで理解できます。</p>
+ <div class="marqw"><div class="marq"><img src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/126e5f84-db02-4862-ba07-6f39622990cf/1796823660895_kj-demo-3-0423010a.webp" alt="かんたんOfficeの教材のページ" loading="lazy"><img src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/126e5f84-db02-4862-ba07-6f39622990cf/1796823667679_kj-demo-4-792bd0b2.webp" alt="かんたんOfficeの教材のページ" loading="lazy"><img src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/126e5f84-db02-4862-ba07-6f39622990cf/1796823673202_kj-demo-5-b5c73929.webp" alt="かんたんOfficeの教材のページ" loading="lazy"><img src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/126e5f84-db02-4862-ba07-6f39622990cf/1796823649128_kj-demo-1-adfe9e72.webp" alt="かんたんOfficeの教材のページ" loading="lazy"><img src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/126e5f84-db02-4862-ba07-6f39622990cf/1796823655123_kj-demo-2-115e98a2.webp" alt="かんたんOfficeの教材のページ" loading="lazy"><img src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/126e5f84-db02-4862-ba07-6f39622990cf/1796823660895_kj-demo-3-0423010a.webp" alt="かんたんOfficeの教材のページ" loading="lazy"><img src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/126e5f84-db02-4862-ba07-6f39622990cf/1796823667679_kj-demo-4-792bd0b2.webp" alt="かんたんOfficeの教材のページ" loading="lazy"><img src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/126e5f84-db02-4862-ba07-6f39622990cf/1796823673202_kj-demo-5-b5c73929.webp" alt="かんたんOfficeの教材のページ" loading="lazy"><img src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/126e5f84-db02-4862-ba07-6f39622990cf/1796823649128_kj-demo-1-adfe9e72.webp" alt="かんたんOfficeの教材のページ" loading="lazy"><img src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/126e5f84-db02-4862-ba07-6f39622990cf/1796823655123_kj-demo-2-115e98a2.webp" alt="かんたんOfficeの教材のページ" loading="lazy"></div></div>
+ <div class="center"><a class="cta" href="#kof-offer">この教材を手に入れる ↓</a></div>
+</div></section>
+
+<section><div class="w">
+ <h2>Officeを覚えるのは、なぜこんなに難しく感じるのでしょう？</h2><p class="sub">わかりにくい解説動画、速すぎる授業、専門用語だらけの説明が原因です。</p>
+ <div class="g3"><div class="card"><span class="app aw">W</span><h3>Word</h3><p>書式、余白、スタイル、目次は、やさしく教えてもらえないと難しく感じます。</p></div><div class="card"><span class="app ae">X</span><h3>Excel</h3><p>数式、セル、グラフは不安のもとです。小さなミスで作業がやり直しになり、どこから直せばよいかわからなくなります。</p></div><div class="card"><span class="app ap">P</span><h3>PowerPoint</h3><p>見やすくて整った資料を作ることは、一部の得意な人だけのものだと思われがちです。</p></div></div>
+ <div class="path"><h3 style="font-size:24px">かんたんOfficeなら、もっとシンプルに進めます</h3><div class="steps5"><span>解説</span><i>→</i><span>学習</span><i>→</i><span>練習</span><i>→</i><span>復習</span><i>→</i><span>上達</span></div></div>
+</div></section>
+
+<section class="lt"><div class="w">
+ <h2>本当に身につけるために必要なものが、すべてそろっています</h2><p class="sub">シンプルで実践的、いつでも手元で使える1冊です。</p>
+ <div class="g3"><div class="card"><span class="ico">🧱</span><h3>基礎から始められる</h3><p>予備知識は不要です。どのテーマもゼロから説明します。</p></div><div class="card"><span class="ico">🧑‍🏫</span><h3>授業をしっかりサポート</h3><p>教室でも自宅でも使える、先生と生徒のための補助教材です。</p></div><div class="card"><span class="ico">🖼️</span><h3>図解でわかりやすい</h3><p>画面の例とイラスト付きの手順で、どの内容も理解しやすくなります。</p></div><div class="card"><span class="ico">✍️</span><h3>練習問題つき</h3><p>学んだことをすぐに試して、しっかり覚えられる実践的な練習問題です。</p></div><div class="card"><span class="ico">📥</span><h3>いつでも見られる</h3><p>PDFをダウンロードして、パソコン・タブレット・スマートフォンで確認できます。</p></div><div class="card"><span class="ico">🗂️</span><h3>すべて整理されている</h3><p>テーマとレベルごとに整理されているので、探している内容がすぐ見つかります。</p></div></div>
+</div></section>
+
+<section><div class="w">
+ <h2>こんな方におすすめです</h2><p class="sub">Word・Excel・PowerPointをつまずかずに理解したい方へ。</p>
+ <div class="g3"><div class="card"><span class="ico">👨‍🏫</span><h3>初心者にパソコンを教えている</h3><p>そのまま使える解説、例、練習問題で、授業をもっとわかりやすく、楽しくできます。</p></div><div class="card"><span class="ico">🧑‍🏫</span><h3>大人やシニアの方に教えている</h3><p>見やすく、順を追ってたどれる教材をお探しの方にぴったりです。</p></div><div class="card"><span class="ico">📚</span><h3>生徒用の練習問題が必要</h3><p>解説のあとに、Word・Excel・PowerPointの理解を深められる練習問題が用意されています。</p></div><div class="card"><span class="ico">💻</span><h3>Officeを基礎から学びたい</h3><p>Word・Excel・PowerPointの基本機能をきちんと習ったことがなく、最初からやり直したい方に。</p></div><div class="card"><span class="ico">💼</span><h3>仕事や勉強で使えるようになりたい</h3><p>文書づくり、データの整理、資料作成に、もっと自信を持ちたい方に。</p></div><div class="card"><span class="ico">📊</span><h3>Excelは難しいと感じていた</h3><p>高度な機能に進む前に、基本操作、簡単な数式、データの整理から理解できます。</p></div></div>
+</div></section>
+
+<section class="lt"><div class="w">
+ <h2>学べる内容</h2><p class="sub">各ソフトを基礎から実用的な機能まで、順番に学べます。</p>
+ <div class="cols"><div class="col w1"><b class="t">WORD</b><ul><li>Wordの画面と基本操作</li><li>文字と段落の書式設定</li><li>スタイル・見出し・自動の目次</li><li>表・画像・リストの使い方</li><li>余白・行間・ページ設定</li><li>文書の保存・PDF・印刷</li></ul></div><div class="col e1"><b class="t">EXCEL</b><ul><li>セル・行・列・ワークシートの基本</li><li>書式設定と並べ替え・フィルター</li><li>数式の基本：SUMとAVERAGEで計算する</li><li>基本の関数：MAX・COUNT・IF・COUNTIF</li><li>グラフの作り方と見せ方</li><li>テーブル・ウィンドウ枠の固定・印刷</li></ul></div><div class="col p1"><b class="t">POWERPOINT</b><ul><li>PowerPointで資料を一から作る</li><li>レイアウト・テーマ・配色</li><li>文字・画像・グラフを入れる</li><li>画面切り替えとアニメーション</li><li>スライドを整理する</li><li>発表本番の進め方</li></ul></div></div>
+ <div class="center" style="margin-top:32px"><a class="cta" href="#kof-offer">今日から学び始める ↓</a></div>
+</div></section>
+
+<section><div class="w">
+ <h2>ご利用の流れ</h2><p class="sub">かんたん・すばやく。数分で教材のすべてにアクセスできます。</p>
+ <div class="g3"><div class="card center"><span class="num">STEP 1</span><h3>ご購入</h3><p>安全な決済で、数クリックで購入を完了します。</p></div><div class="card center"><span class="num">STEP 2</span><h3>アクセスを受け取る</h3><p>購入後すぐに、教材へのリンクがメールで届きます。</p></div><div class="card center"><span class="num">STEP 3</span><h3>PDFを開く</h3><p>PDFをダウンロードして、好きな時に好きな場所で学び始めましょう。</p></div></div>
+</div></section>
+
+<section class="offer" id="kof-offer"><div class="w">
+ <h2>今日だけの特別価格で、かんたんOfficeを手に入れましょう</h2><p class="sub">Word + Excel + PowerPoint + 練習問題 + 522の実践資料</p>
+ <div class="obox">
+  <img src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/126e5f84-db02-4862-ba07-6f39622990cf/1796823679018_kj-mockup-de859863.webp" alt="かんたんOffice">
+  <div class="once">お支払いは1回のみ</div>
+  <div class="old">{{original_price}}</div>
+  <div class="new">{{price}}</div>
+  <ul class="ticks"><li>522の実践資料をPDFで</li><li>Word・Excel・PowerPointを基礎から</li><li>ステップごとの図解でわかりやすい</li><li>練習問題とガイド付き実習</li><li>すぐにアクセス、ずっと使える</li><li>7日間返金保証</li></ul>
+  <a class="cta" href="/checkout" data-checkout="">今すぐアクセスする →</a>
+  <p class="note">安全な決済 · すぐにアクセス</p>
+ </div>
+</div></section>
+
+<section><div class="w seal">
+ <div class="b"><span>7</span>日間<br>返金保証</div>
+ <div><h2>7日間返金保証</h2><p style="color:var(--mut)">リスクなしでかんたんOfficeをお試しください。7日以内に教材が合わないと感じたら、全額返金をお求めいただけます。理由は聞きません。</p></div>
+</div></section>
+
+<section class="lt"><div class="w faq">
+ <h2>よくあるご質問</h2><details><summary>動画講座ですか？</summary><p>いいえ。かんたんOfficeは、図解、例、練習問題をまとめたPDF形式のデジタル教材です。好きな時に見返せます。</p></details><details><summary>経験は必要ですか？</summary><p>まったく必要ありません。ゼロから始める方のための教材で、どのテーマも基本から順番に進みます。</p></details><details><summary>Word・Excel・PowerPointのすべてが入っていますか？</summary><p>はい。PDFには3つのソフトすべてが入っていて、それぞれに章、実践例、練習問題があります。</p></details><details><summary>PDFをダウンロードできますか？</summary><p>はい。購入後すぐにアクセスでき、パソコン・タブレット・スマートフォンにダウンロードできます。</p></details><details><summary>印刷できますか？</summary><p>はい。個人で使う範囲で印刷でき、紙でも見返せます。</p></details><details><summary>どのバージョンのOfficeに対応していますか？</summary><p>最新のMicrosoft 365の画面をもとにしていますが、基本の考え方は以前のバージョンでも同じように使えます。</p></details><details><summary>価格はいくらですか？</summary><p>今日だけ、{{original_price}}のところ{{price}}です。お支払いは1回のみで、サブスクリプションではありません。</p></details><details><summary>通貨は自動で変換されますか？</summary><p>はい。安全な決済画面で、お住まいの地域の通貨に自動で換算されます。</p></details><details><summary>保証はありますか？</summary><p>はい。7日間返金保証があります。教材が合わなかった場合は、全額返金をお求めいただけます。</p></details>
+</div></section>
+
+<section class="fin"><div class="w center">
+ <h2>今日から、Word・Excel・PowerPointがわかるようになりましょう</h2><p class="sub">522の実践資料 · Word · Excel · PowerPoint</p>
+ <div class="old">{{original_price}}</div><div class="new">{{price}}</div>
+ <a class="cta" href="#kof-offer">かんたんOfficeを手に入れる ↓</a>
+ <p class="note">お支払いは1回のみ · すぐにアクセス · 7日間返金保証</p>
+</div></section>
+
+<footer><b>かんたんOffice</b>© 2026 かんたんOffice. All rights reserved.<br>かんたんOfficeはPDF形式のデジタル教材です。お支払いの承認後、すぐにアクセスできます。Microsoftとは関係のない独立した教材です。</footer>
+</div>
+<script>
+(function(){try{var d=new Date();var el=document.getElementById('kofDate');if(el)el.textContent="\u4eca\u65e5\u3060\u3051\u306e\u7279\u5225\u4fa1\u683c"+' · '+d.toLocaleDateString("ja-JP",{day:'numeric',month:'long',year:'numeric'});}catch(e){}})();
+</script>
+</body>
+</html>
