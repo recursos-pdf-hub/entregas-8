@@ -1,0 +1,448 @@
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Noto+Kufi+Arabic:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--navy:#1F2A44;--navy2:#2B3A5E;--coral:#B8452F;--coral2:#963624;--ct:#B8472A;--encre:#1F2A44;--gris:#5B6275;--creme:#FFFDF8;--sable:#F6F0E4;--ligne:#E8E0CF;--sage:#2F8F6F;--sage2:#E4F2EC;--peche:#FBE4D9;--or:#F0B98F;
+  --m1:#3B7CA6;--m2:#E0663F;--m3:#8E5DB5;--m4:#2F8F6F;--m5:#C9901A;--m6:#C23F6A;--m7:#3E9A9A;--m8:#5B6B8F;--m9:#B8452F;
+  --titre:'Noto Kufi Arabic','IBM Plex Sans Arabic','Noto Sans Arabic',sans-serif;--sans:'IBM Plex Sans Arabic','Noto Sans Arabic',system-ui,sans-serif;--r:18px}
+.ifj-root,.ifj-root *{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html,body{background:var(--creme);margin:0;padding:0}
+.ifj-root{background:var(--creme);color:var(--encre);font:400 17px/1.75 var(--sans);overflow-x:hidden;overflow-wrap:break-word;direction:rtl;text-align:right}
+.ifj-root img{max-width:100%;height:auto;display:block}
+.ifj-root a{color:inherit}
+.ifj-wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.ifj-narrow{max-width:720px;margin:0 auto}
+.ifj-root section{padding:64px 0}
+.ifj-eyebrow{display:block;font:800 12.5px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--ct);text-align:center;margin-bottom:12px}
+.ifj-root h1,.ifj-root h2,.ifj-root h3{font-family:var(--titre);font-weight:700;color:var(--navy);line-height:1.14}
+.ifj-root h2{font-size:clamp(27px,5.2vw,40px);text-align:center;margin-bottom:14px}
+.ifj-hl{background:linear-gradient(transparent 58%,var(--or) 58%);padding:0 3px}
+.ifj-lead{text-align:center;color:var(--gris);font-size:18px;max-width:680px;margin:0 auto 30px}
+.ifj-btn{display:block;width:100%;max-width:460px;margin:26px auto 0;background:var(--coral);color:#fff;text-decoration:none;text-align:center;font:800 18px var(--sans);letter-spacing:.02em;padding:19px 22px;border-radius:999px;box-shadow:0 10px 24px rgba(224,102,63,.32);transition:transform .15s,background .15s}
+.ifj-btn:hover{background:var(--coral2);transform:translateY(-1px)}
+.ifj-btn small{display:block;font:600 12.5px var(--sans);opacity:.95;margin-top:3px;letter-spacing:0}
+.ifj-pulse{animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 10px 24px rgba(224,102,63,.32),0 0 0 0 rgba(224,102,63,.42)}50%{box-shadow:0 10px 24px rgba(224,102,63,.32),0 0 0 12px rgba(224,102,63,0)}}
+html.js .ifj-reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+html.js .ifj-reveal.ifj-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}html.js .ifj-reveal{opacity:1;transform:none;transition:none}.ifj-pulse{animation:none}}
+#ifj-offer{scroll-margin-top:24px}
+
+.ifj-topbar{background:var(--navy);color:#fff;text-align:center;font:800 13px var(--sans);letter-spacing:.08em;padding:10px 12px;text-transform:uppercase}
+.ifj-topbar b{color:var(--or)}
+
+.ifj-hero{padding:30px 0 50px;background:linear-gradient(180deg,var(--creme) 0,var(--sable) 100%)}
+.ifj-hero h1{font-size:clamp(32px,6.6vw,56px);text-align:center;max-width:900px;margin:0 auto 14px}
+.ifj-hero .ifj-sub{text-align:center;font-size:18.5px;color:#3E465C;max-width:720px;margin:0 auto 18px}
+.ifj-pills{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 auto 22px;max-width:780px}
+.ifj-pills span{color:#fff;border-radius:999px;padding:5px 13px;font:700 13.5px var(--sans)}
+.ifj-hero .ifj-shot{width:100%;max-width:760px;margin:0 auto;border-radius:24px}
+.ifj-checks{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 18px;max-width:640px;margin:24px auto 0;font-size:15.5px}
+.ifj-checks li{list-style:none;display:flex;gap:9px;align-items:flex-start}
+.ifj-checks li::before{content:'';flex:none;width:20px;height:20px;margin-top:2px;border-radius:50%;background:var(--sage) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/13px no-repeat}
+.ifj-secure{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin-top:12px;font-size:13px;color:var(--gris)}
+.ifj-hero-price{text-align:center;margin-top:16px;font-size:16px;color:var(--gris)}
+.ifj-hero-price s{font-weight:700}
+.ifj-hero-price b{font:700 32px var(--titre);color:var(--ct);margin-inline-start:6px}
+.ifj-hero-price .ifj-off{display:inline-block;background:var(--coral);color:#fff;font:800 12.5px var(--sans);letter-spacing:.06em;border-radius:999px;padding:3px 10px;margin-inline-start:8px;vertical-align:middle}
+
+.ifj-scenes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:880px;margin:0 auto}
+.ifj-scenes div{background:#fff;border:1px solid var(--ligne);border-radius:var(--r);padding:20px;display:flex;gap:14px;align-items:flex-start;font-size:16px;color:#3E465C}
+.ifj-scenes span{flex:none;font-size:28px;line-height:1}
+.ifj-closing{font:700 22px/1.4 var(--titre);color:var(--navy);text-align:center;max-width:760px;margin:30px auto 0}
+.ifj-agi{list-style:none;display:grid;gap:12px;margin-top:10px}
+.ifj-agi li{background:#fff;border:1px solid var(--ligne);border-inline-start:5px solid var(--coral);border-radius:14px;padding:14px 18px;font-size:16.5px;color:#3E465C}
+
+.ifj-sol{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1fr);gap:36px;align-items:center;max-width:1000px;margin:0 auto}
+.ifj-sol img{width:100%;border-radius:10px;box-shadow:0 16px 40px rgba(31,42,68,.2)}
+.ifj-sol h2{text-align:start}
+.ifj-sol p{color:#3E465C;margin-bottom:12px}
+.ifj-sol img.ifj-mock{border-radius:var(--r);box-shadow:none}
+
+.ifj-anat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:start;max-width:1000px;margin:0 auto}
+.ifj-anat img{width:100%;border-radius:10px;box-shadow:0 16px 40px rgba(31,42,68,.2);background:#fff}
+.ifj-blocks{list-style:none;display:grid;gap:10px;counter-reset:b}
+.ifj-blocks li{counter-increment:b;background:#fff;border:1px solid var(--ligne);border-radius:14px;padding:12px 52px 12px 14px;position:relative;font-size:15.5px;color:#3E465C}
+.ifj-blocks li::before{content:counter(b);position:absolute;right:12px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;font:700 15px/28px var(--titre);text-align:center}
+.ifj-blocks li b{display:block;color:var(--navy);font:700 17px var(--titre)}
+.ifj-blocks li.ifj-role{background:var(--peche);border-color:#F3C9B4}.ifj-blocks li.ifj-role::before{background:var(--coral)}
+.ifj-blocks li.ifj-memo{background:var(--sage2);border-color:#BFE0D1}.ifj-blocks li.ifj-memo::before{background:var(--sage)}
+
+.ifj-dark{background:var(--navy);color:#DADFEC}
+.ifj-dark h2{color:#fff}.ifj-dark .ifj-lead{color:#B6BED3}.ifj-dark .ifj-eyebrow{color:var(--or)}
+.ifj-mods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:1000px;margin:0 auto}
+.ifj-mod{background:#fff;color:var(--navy);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.ifj-mod .ifj-hd{background:var(--c);color:#fff;padding:14px 16px 12px}
+.ifj-mod .ifj-hd small{display:block;font:800 11px var(--sans);letter-spacing:.16em;text-transform:uppercase;opacity:.9}
+.ifj-mod .ifj-hd b{display:block;font:700 19px/1.2 var(--titre);margin-top:3px}
+.ifj-mod .ifj-hd i{font:800 13px var(--sans);font-style:normal;opacity:.95}
+.ifj-mod ul{list-style:none;padding:12px 16px 14px;font-size:14.5px;color:#3E465C;display:grid;gap:6px}
+.ifj-mod li{padding-inline-start:14px;position:relative}
+.ifj-mod li::before{content:'';position:absolute;right:0;top:.65em;width:6px;height:6px;border-radius:50%;background:var(--c)}
+.ifj-count{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:30px auto 0;max-width:860px}
+.ifj-count div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:14px 18px;text-align:center;min-width:170px}
+.ifj-count b{display:block;font:700 34px var(--titre);color:var(--or)}
+.ifj-count span{font-size:14px;color:#C5CBDC}
+
+.ifj-pgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:980px;margin:0 auto}
+.ifj-pgs figure{margin:0}
+.ifj-pgs img{width:100%;border-radius:8px;box-shadow:0 14px 34px rgba(31,42,68,.2);background:#fff}
+.ifj-pgs figcaption{text-align:center;font:700 14px var(--sans);color:var(--gris);margin-top:10px}
+.ifj-pgs figcaption b{display:block;color:var(--navy);font-size:15px}
+
+.ifj-bonus-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:1000px;margin:0 auto}
+.ifj-bonus{background:#fff;border:1px solid var(--ligne);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.ifj-bonus .ifj-art{background:var(--sable);border-bottom:1px solid var(--ligne)}
+.ifj-bonus .ifj-art img{width:100%;aspect-ratio:1/.8;object-fit:cover;object-position:50% 20%}
+.ifj-bonus .ifj-bd{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.ifj-bonus .ifj-tag{font:800 12px var(--sans);letter-spacing:.16em;color:var(--ct);text-transform:uppercase}
+.ifj-bonus h3{font-size:22px;margin:4px 0 8px}
+.ifj-bonus p{font-size:15.5px;color:#3E465C;flex:1}
+.ifj-bonus .ifj-val{margin-top:12px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;font-size:14px;color:var(--gris)}
+.ifj-bonus .ifj-val b{color:var(--sage);font:800 15px var(--sans);letter-spacing:.06em}
+.ifj-total{max-width:560px;margin:26px auto 0;text-align:center;background:var(--peche);border-radius:var(--r);padding:16px;font-size:18px}
+.ifj-total b{color:var(--ct)}
+
+.ifj-yesno{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;max-width:940px;margin:0 auto}
+.ifj-yesno > div{background:#fff;border:1px solid var(--ligne);border-radius:var(--r);padding:24px 22px}
+.ifj-yesno h3{font-size:22px;margin-bottom:12px}
+.ifj-yesno ul{list-style:none;display:grid;gap:10px;font-size:15.5px;color:#3E465C}
+.ifj-yesno li{display:flex;gap:10px;align-items:flex-start}
+.ifj-yesno li::before{flex:none;width:22px;height:22px;border-radius:50%;font:800 12px/22px var(--sans);text-align:center;color:#fff;margin-top:1px}
+.ifj-yes li::before{content:'✓';background:var(--sage)}
+.ifj-no li::before{content:'✕';background:#AEB3C0}
+.ifj-no{background:#FBFAF8 !important}
+
+.ifj-live{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;max-width:1040px;margin:0 auto}
+.ifj-live > div{background:#fff;border:1px solid var(--ligne);border-radius:var(--r);padding:22px 20px}
+.ifj-live .ifj-step{font:800 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ct);margin-bottom:6px}
+.ifj-live b{display:block;font:700 19px/1.25 var(--titre);color:var(--navy);margin-bottom:8px}
+.ifj-live p{font-size:15.5px;color:#3E465C}
+
+#ifj-offer{background:linear-gradient(180deg,var(--sable),var(--creme))}
+.ifj-timer{display:flex;justify-content:center;gap:8px;margin:10px 0 26px;direction:ltr}
+.ifj-timer div{background:var(--navy);color:#fff;border-radius:12px;min-width:68px;padding:10px 6px;text-align:center;font:800 30px/1 var(--sans)}
+.ifj-timer small{display:block;font:700 10.5px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--or);margin-top:5px}
+.ifj-timer .ifj-sep{background:none;min-width:0;color:var(--navy);padding:10px 0}
+.ifj-offer{max-width:580px;margin:0 auto;background:#fff;border:2px solid var(--coral);border-radius:26px;padding:28px 26px 26px;box-shadow:0 20px 50px rgba(31,42,68,.14);position:relative}
+.ifj-offer .ifj-ribbon{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--coral);color:#fff;font:800 12.5px var(--sans);letter-spacing:.16em;padding:7px 18px;border-radius:999px;white-space:nowrap}
+.ifj-offer h3{text-align:center;font-size:25px;margin:6px 0 16px}
+.ifj-offer img{width:100%;border-radius:16px;margin-bottom:16px}
+.ifj-offer ul{list-style:none;font-size:16px;display:grid;gap:8px}
+.ifj-offer li{display:flex;gap:9px}
+.ifj-offer li::before{content:'✓';flex:none;color:#fff;background:var(--sage);width:20px;height:20px;border-radius:50%;font:800 12px/20px var(--sans);text-align:center;margin-top:2px}
+.ifj-offer li.ifj-b::before{content:'🎁';background:none;font-size:15px}
+.ifj-price{text-align:center;margin-top:20px}
+.ifj-price .ifj-from{color:var(--gris);font-size:17px}
+.ifj-price .ifj-from s{font-weight:700}
+.ifj-price .ifj-now{font:700 66px/1.05 var(--titre);color:var(--ct)}
+.ifj-price .ifj-pay{font-size:14px;color:var(--gris)}
+.ifj-when{margin-top:16px;background:var(--sable);border-radius:14px;padding:12px 14px;font-size:14.5px;color:#3E465C}
+.ifj-when b{color:var(--navy)}
+.ifj-last{text-align:center;font-weight:800;color:var(--ct);margin-top:14px}
+.ifj-small{text-align:center;font-size:14px;color:var(--gris);margin-top:6px}
+
+.ifj-guar{display:flex;gap:26px;align-items:center;max-width:800px;margin:0 auto;background:#fff;border:1px solid var(--ligne);border-radius:24px;padding:28px}
+.ifj-seal{flex:none;width:132px;height:132px;border-radius:50%;background:var(--navy);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;border:4px solid var(--or);box-shadow:0 0 0 6px var(--peche)}
+.ifj-seal b{font:700 46px/1 var(--titre);color:var(--or)}.ifj-seal span{font:800 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;text-align:center}
+.ifj-guar h3{font-size:25px;margin-bottom:6px}
+.ifj-guar p{color:#3E465C}
+
+.ifj-faq{max-width:760px;margin:0 auto}
+.ifj-faq details{background:#fff;border:1px solid var(--ligne);border-radius:14px;margin-bottom:10px}
+.ifj-faq summary{list-style:none;cursor:pointer;padding:17px 20px 17px 50px;font:700 17px var(--sans);color:var(--navy);position:relative}
+.ifj-faq summary::-webkit-details-marker{display:none}
+.ifj-faq summary::after{content:'+';position:absolute;left:20px;top:50%;transform:translateY(-50%);font:600 26px var(--sans);color:var(--ct)}
+.ifj-faq details[open] summary::after{content:'–'}
+.ifj-faq .ifj-a{padding:0 20px 18px;color:#3E465C;font-size:16px}
+
+.ifj-final{background:var(--navy);text-align:center}
+.ifj-final h2{color:#fff}.ifj-final p{color:#C5CBDC;max-width:640px;margin:0 auto}
+.ifj-root footer{background:#161F35;color:#9AA3BA;font-size:13.5px;padding:30px 0 100px;text-align:center}
+.ifj-root footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-bottom:10px}
+.ifj-root footer nav a{color:#DADFEC;text-decoration:none}
+
+.ifj-sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-top:1px solid var(--ligne);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;transform:translateY(110%);transition:transform .3s}
+.ifj-sticky.ifj-show{transform:none}
+.ifj-sticky .ifj-p{font:600 15px/1.2 var(--sans);color:var(--gris)}
+.ifj-sticky .ifj-p b{display:block;font:700 24px var(--titre);color:var(--ct)}
+.ifj-sticky a{flex:1;background:var(--coral);color:#fff;text-decoration:none;text-align:center;font:800 16px var(--sans);padding:14px;border-radius:999px}
+#toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:12px 18px;border-radius:12px;font-size:14px;z-index:60;display:none;max-width:90vw}
+
+@media (max-width:900px){
+  .ifj-live{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ifj-bonus-grid{grid-template-columns:minmax(0,1fr);max-width:560px}
+  .ifj-mods{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:760px){
+  .ifj-root section{padding:50px 0}
+  .ifj-scenes,.ifj-yesno,.ifj-sol,.ifj-live,.ifj-anat{grid-template-columns:minmax(0,1fr)}
+  .ifj-sol h2{text-align:center}
+  .ifj-pgs{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .ifj-guar{flex-direction:column;text-align:center;padding:24px 20px}
+  .ifj-checks{grid-template-columns:minmax(0,1fr);max-width:360px}
+  .ifj-root{font-size:16.5px}
+}
+@media (max-width:520px){
+  .ifj-mods{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:360px){
+  .ifj-timer div{min-width:58px;font-size:26px}
+  .ifj-offer{padding:26px 18px 22px}
+}
+@media (min-width:761px){.ifj-sticky{display:none}}
+
+.ifj-root,.ifj-root *{letter-spacing:0!important;text-transform:none!important}
+.ifj-root h1,.ifj-root h2,.ifj-root h3{line-height:1.5}
+.ifj-btn .ifj-arrow{display:inline-block;margin-inline-start:6px}
+@media (max-width:520px){
+  .ifj-wrap{padding:0 16px}
+  .ifj-hero h1{font-size:27px;line-height:1.5}
+  .ifj-root h2{font-size:24px}
+  .ifj-offer{padding:28px 18px 22px}
+  .ifj-price .ifj-now{font-size:52px}
+  .ifj-offer .ifj-ribbon{font-size:11px;padding:7px 14px}
+  .ifj-btn{font-size:17px;padding:17px 16px}
+  .ifj-count div{min-width:140px}
+  .ifj-pills span{font-size:12.5px}
+  .ifj-hero-price b{font-size:28px}
+}
+@media (max-width:380px){
+  .ifj-hero h1{font-size:25px}
+  .ifj-root h2{font-size:22px}
+  .ifj-price .ifj-now{font-size:44px}
+  .ifj-timer div{min-width:56px;font-size:24px}
+  .ifj-count div{min-width:0;flex:1 1 40%}
+  .ifj-pgs{gap:10px}
+}
+.ifj-root bdi{unicode-bidi:isolate;white-space:nowrap}
+</style>
+<script>try{document.documentElement.classList.add('js');}catch(e){}</script>
+<div class="ifj-root" dir="rtl" lang="ar">
+<div class="ifj-topbar">عرض الإطلاق · ساري حتى منتصف الليل: <b id="ifj-today">—</b></div>
+<section class="ifj-hero">
+<div class="ifj-wrap">
+<span class="ifj-eyebrow">لأطباء الأسنان والمقيمين وطلاب الدراسات العليا · ملف ⁦PDF⁩ قابل للطباعة</span>
+<h1>زراعة الأسنان تصبح أسهل بكثير <span class="ifj-hl">حين تراها أمام عينيك.</span></h1>
+<p class="ifj-sub"><b>بطاقات زراعة الأسنان المصوّرة</b>: 100 بطاقة مصوّرة، خطوة سريرية واحدة في كل صفحة: التقييم وCBCT، التشريح الخطر، اختيار الغرسة، الجراحة، التحميل، الطعوم العظمية ورفع الجيب الفكي، الأنسجة الرخوة، التعويضات، المضاعفات، المتابعة. في كل بطاقة: <b>رسم توضيحي مرسوم خصيصًا</b>، <b>أرقام أساسية</b> و <b>حالة سريرية مع خطوات التصرف</b>.</p>
+<div class="ifj-pills"><span style="background:#2F6F8F">التقييم وCBCT</span><span style="background:#A23B72">التشريح الخطر</span><span style="background:#3E7C74">اختيار الغرسة</span><span style="background:#3D5A99">الجراحة</span><span style="background:#B0701A">التحميل</span><span style="background:#6A4C93">الطعوم ورفع الجيب</span><span style="background:#2E7D4F">الأنسجة الرخوة</span><span style="background:#9A4A2E">التعويضات</span><span style="background:#B23A48">المضاعفات</span><span style="background:#45607E">المتابعة</span></div>
+<img alt="بطاقات زراعة الأسنان المصوّرة: غلاف ملف PDF وبطاقتان" class="ifj-shot" fetchpriority="high" height="1254" src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/b0aac44e-d79b-49da-8003-cfbe3af5d840/1797097221173_ar-principal-v2-53c954b0.webp" width="1254"/>
+<ul class="ifj-checks">
+<li>100 بطاقة مصوّرة، خطوة سريرية واحدة في كل صفحة ⁦A4⁩</li>
+<li>في كل بطاقة رسم توضيحي خاص وأرقام أساسية</li>
+<li>حالة سريرية مع الخطوات ①–④، فخّ شائع، اختبر نفسك</li>
+<li>تنزيل فوري: ملف ⁦PDF⁩ من 115 صفحة، على الهاتف أو مطبوعًا</li>
+</ul>
+<div class="ifj-hero-price">السعر المعتاد: <s><bdi>{{original_price}}</bdi></s> <b><bdi>{{price}}</bdi></b><span class="ifj-off">خصم <bdi>{{savings}}</bdi></span></div>
+<a class="ifj-btn ifj-pulse" data-cta="hero" href="#ifj-offer">أريد الوصول الآن<span class="ifj-arrow">↓</span><small>100 بطاقة + هدية — <span><bdi>{{price}}</bdi></span></small></a>
+<div class="ifj-secure"><span>🔒 دفع آمن</span><span>⬇️ وصول فوري عبر البريد الإلكتروني</span><span>↩︎ ضمان 7 أيام</span></div>
+</div>
+</section>
+<section id="ifj-problem" style="background:#fff">
+<div class="ifj-wrap">
+<span class="ifj-eyebrow">هل يبدو هذا مألوفًا؟</span>
+<h2>محاضرات، ملاحظات، ملفات ⁦PDF⁩ متفرقة… <span class="ifj-hl">ثم التردد في لحظة القرار.</span></h2>
+<p class="ifj-lead">الخطأ في زراعة الأسنان لا ينتج عن قلة الدراسة، بل عن رقم لا تتذكره في اللحظة الحاسمة.</p>
+<div class="ifj-scenes ifj-reveal">
+<div><span>📏</span><p>⁦12.5 mm⁩ بين قمة الحافة السنخية والقناة السنخية السفلية. <b>غرسة بطول ⁦10 mm⁩ أم ⁦11.5 mm⁩</b>؟ وإلى أي عمق يتجاوزها المثقب؟</p></div>
+<div><span>🦷</span><p>غرسة بجوار سنّ طبيعية. <b>ما المسافة الدنيا اللازمة</b>؟ وماذا سيحدث للحليمة بين السنية؟</p></div>
+<div><span>🩸</span><p>مريض يتناول مضادات التخثر أو البيسفوسفونات، مدخّن أو مصاب بالسكري: قبل وضع الغرسة، <b>ما الذي يجب تعديله</b>؟</p></div>
+<div><span>⚠️</span><p>نزف عند السبر بعمق ⁦5 mm⁩ حول غرسة. <b>التهاب الغشاء المخاطي حول الغرسة أم التهاب ما حول الغرسة</b>؟</p></div>
+</div>
+<p class="ifj-closing">ما ينقصك ليس المعرفة، بل صفحة واضحة فيها الرسم الصحيح، في اللحظة التي تحتاجها.</p>
+</div>
+</section>
+<section id="ifj-solution">
+<div class="ifj-wrap">
+<div class="ifj-sol ifj-reveal">
+<img alt="بطاقة 201: مسافة الأمان من القناة السنخية السفلية (هامش أمان 2 mm)" class="ifj-mock" height="1685" loading="lazy" src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/b0aac44e-d79b-49da-8003-cfbe3af5d840/1797097191805_ar-f201-bb265b24.webp" width="1191"/>
+<div>
+<span class="ifj-eyebrow" style="text-align:start">الحل</span>
+<h2>خطوة سريرية واحدة = صفحة واحدة. <span class="ifj-hl">والرسم التوضيحي أمام عينيك.</span></h2>
+<p><b>بطاقات زراعة الأسنان المصوّرة</b>: 100 موضوع في زراعة الأسنان مرتّبة في 10 وحدات، من التقييم قبل الزراعة حتى المتابعة الدورية حول الغرسة.</p>
+<p>في كل بطاقة تجد: <b>الخلاصة في بضعة أسطر</b>، <b>أرقام أساسية</b> (مسافات، عتبات، مدد زمنية)، <b>رسمًا توضيحيًا خاصًا بالبطاقة</b> (مقطع دهليزي-لساني، منظر إنسي-وحشي، الجيب الفكي، تسلسل الحفر، شجرة القرار…)، <b>حالة سريرية مع خطوات التصرف</b>، <b>للحفظ</b>، <b>فخّ شائع</b> و <b>اختبر نفسك</b> (مع الإجابة والشرح).</p>
+<p>أُعدّت استنادًا إلى مؤتمرات الإجماع لـITI وورشة العمل العالمية 2017 وإرشادات ⁦EAO⁩ وغيرها من بيانات الإجماع، وإلى المراجعات المنهجية والدراسات السريرية. <b>المراجع مذكورة أسفل كل صفحة</b>. جميع الحالات افتراضية.</p>
+</div>
+</div>
+</div>
+</section>
+<section style="background:#fff">
+<div class="ifj-wrap">
+<span class="ifj-eyebrow">داخل البطاقة</span>
+<h2>رفع الجيب بالنافذة الجانبية، <span class="ifj-hl">تمامًا كما يظهر في ملف ⁦PDF⁩</span></h2>
+<p class="ifj-lead">البطاقة 607 كاملة في صفحة واحدة.</p>
+<div class="ifj-anat ifj-reveal">
+<img alt="بطاقة 607: رفع الجيب بالنافذة الجانبية" height="1685" loading="lazy" src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/b0aac44e-d79b-49da-8003-cfbe3af5d840/1797097204988_ar-f607-961d8303.webp" width="1191"/>
+<ol class="ifj-blocks">
+<li><b>بجملة واحدة · الخلاصة</b>أولًا الخلاصة مباشرة، ثم ما يجب أن تعرفه.</li>
+<li class="ifj-role"><b>أرقام أساسية ورسم توضيحي</b>الأرقام التي تحسم القرار، والرسم الخاص بالبطاقة.</li>
+<li><b>حالة سريرية، الخطوات ①–④</b>موقف يحدث في العيادة، وخطوات التصرف بالترتيب.</li>
+<li class="ifj-memo"><b>للحفظ، فخّ شائع، اختبر نفسك</b>حيلة لتثبيت المعلومة، الخطأ الشائع، و5 خيارات مع الإجابة.</li>
+</ol>
+</div>
+</div>
+</section>
+<section class="ifj-dark">
+<div class="ifj-wrap">
+<span class="ifj-eyebrow">100 بطاقة · 10 وحدات</span>
+<h2>من التقييم قبل الزراعة <span style="color:var(--or)">حتى المتابعة</span></h2>
+<p class="ifj-lead">كل بطاقة تتسع في صفحة ⁦A4⁩ واحدة.</p>
+<div class="ifj-mods ifj-reveal">
+<div class="ifj-mod" style="--c:#2F6F8F"><div class="ifj-hd"><small>الوحدة 1</small><b>التقييم والتصوير قبل الزراعة</b><i>10 بطاقات</i></div><ul><li>التاريخ الطبي، موانع الاستعمال، التخطيط الموجَّه بالتعويض</li><li>الصورة البانورامية أم ⁦CBCT⁩، قراءة المقطع العرضي</li><li>تصنيف ⁦Cawood &amp⁩; ⁦Howell⁩، جودة العظم ⁦D1–D4⁩، الدلائل الجراحية</li></ul></div>
+<div class="ifj-mod" style="--c:#A23B72"><div class="ifj-hd"><small>الوحدة 2</small><b>البنى التشريحية الخطرة</b><i>10 بطاقات</i></div><ul><li>القناة السنخية السفلية، الثقبة الذقنية، الحلقة الأمامية</li><li>الثقوب اللسانية، التقعّر اللساني، العصب اللساني</li><li>الجيب الفكي، القناة القاطعة، جذور الأسنان المجاورة</li></ul></div>
+<div class="ifj-mod" style="--c:#3E7C74"><div class="ifj-hd"><small>الوحدة 3</small><b>اختيار الغرسة والتخطيط</b><i>10 بطاقات</i></div><ul><li>أنواع الوصلة، تبديل المنصة (⁦platform switching⁩)، معالجة السطح</li><li>القطر، الطول، ⁦bone level⁩ أم ⁦tissue level⁩</li><li>مسافتا ⁦1.5 mm⁩ و3 ⁦mm⁩، الموضع ثلاثي الأبعاد</li></ul></div>
+<div class="ifj-mod" style="--c:#3D5A99"><div class="ifj-hd"><small>الوحدة 4</small><b>البروتوكول الجراحي</b><i>10 بطاقات</i></div><ul><li>التعقيم، الوقاية بالمضادات الحيوية، الشقوق والشرائح</li><li>تسلسل الحفر، عتبة ⁦47 °C⁩، الحفر الناقص (⁦underdrilling⁩)</li><li>عزم الإدخال وISQ، الخياطة، الرعاية بعد الجراحة</li></ul></div>
+<div class="ifj-mod" style="--c:#B0701A"><div class="ifj-hd"><small>الوحدة 5</small><b>الاندماج العظمي والتحميل</b><i>10 بطاقات</i></div><ul><li>الثبات الأولي والثانوي، انخفاض الثبات في الأسابيع ⁦2–4⁩</li><li>التحميل الفوري والمبكر والتقليدي</li><li>الغرس الفوري بعد القلع، الحفاظ على السنخ</li></ul></div>
+<div class="ifj-mod" style="--c:#6A4C93"><div class="ifj-hd"><small>الوحدة 6</small><b>الطعوم العظمية وGBR ورفع الجيب الفكي</b><i>10 بطاقات</i></div><ul><li>تصنيف العيوب العظمية، المواد، الأغشية، مبادئ ⁦PASS⁩</li><li>الطُّعم العظمي الكتلي، توسيع الحافة (⁦ridge expansion⁩)</li><li>رفع الجيب بالنافذة الجانبية وعبر القمة، انثقاب غشاء شنايدر</li></ul></div>
+<div class="ifj-mod" style="--c:#2E7D4F"><div class="ifj-hd"><small>الوحدة 7</small><b>الأنسجة الرخوة والجماليات</b><i>10 بطاقات</i></div><ul><li>الغشاء المخاطي المتقرّن، سماكة النسيج، طُعم النسيج الضام</li><li>الحليمة: قاعدة ⁦5 mm⁩، وبين غرستين</li><li>ملف البزوغ، المنطقة الجمالية</li></ul></div>
+<div class="ifj-mod" style="--c:#9A4A2E"><div class="ifj-hd"><small>الوحدة 8</small><b>الدعامات والتعويضات</b><i>10 بطاقات</i></div><ul><li>مثبّت باللولب أم بالإسمنت، الدعامات، المواد</li><li>طبعة ⁦pick-up⁩ وطبعة ⁦transfer⁩ والطبعة الرقمية</li><li>عزم الشد، الإطباق، الجسور، الطقم فوق الغرسات</li></ul></div>
+<div class="ifj-mod" style="--c:#B23A48"><div class="ifj-hd"><small>الوحدة 9</small><b>المضاعفات والتهاب ما حول الغرسة</b><i>10 بطاقات</i></div><ul><li>النزف، إصابة العصب السنخي السفلي</li><li>التهاب الغشاء المخاطي حول الغرسة والتهاب ما حول الغرسة: التشخيص والعلاج</li><li>ارتخاء اللولب، الكسور، فائض الإسمنت</li></ul></div>
+<div class="ifj-mod" style="--c:#45607E"><div class="ifj-hd"><small>الوحدة 10</small><b>المرضى ذوو الخطورة والمتابعة</b><i>10 بطاقات</i></div><ul><li>التدخين، السكري، مضادات التخثر، الأدوية المضادة للارتشاف</li><li>العلاج الإشعاعي السابق، التهاب دواعم السن، صرير الأسنان</li><li>المتابعة الشعاعية، المتابعة الدورية، إمكانية التتبّع</li></ul></div>
+</div>
+<div class="ifj-count ifj-reveal">
+<div><b>100</b><span>بطاقة مصوّرة</span></div><div><b>100</b><span>حالة سريرية</span></div><div><b>10</b><span>وحدات</span></div><div><b>115</b><span>صفحة ⁦A4⁩</span></div>
+</div>
+<a class="ifj-btn" data-cta="modules" href="#ifj-offer" style="background:var(--or);color:var(--navy);box-shadow:none">أريد الوصول الآن<span class="ifj-arrow">↓</span></a>
+</div>
+</section>
+<section>
+<div class="ifj-wrap">
+<div class="ifj-sol ifj-reveal">
+<div>
+<span class="ifj-eyebrow" style="text-align:start">الأخطاء الشائعة</span>
+<h2>الأخطاء الشائعة، <span class="ifj-hl">اكتشفها قبل أن تجلس إلى كرسي العلاج.</span></h2>
+<p><b>هل تقيس ارتفاع العظم على الصورة البانورامية؟</b> التكبير وتراكب الصور يحرفان القياس: تشرح البطاقة 201 لماذا نقيس على مقطع ⁦CBCT⁩، ولماذا يتعمّق المثقب غالبًا أكثر من الغرسة.</p>
+<p><b>التهاب الغشاء المخاطي حول الغرسة أم التهاب ما حول الغرسة؟</b> النزف عند السبر وحده لا يكفي: الفقد العظمي على الصورة الشعاعية هو ما يحسم (البطاقة 905، تعريفات ورشة العمل العالمية 2017).</p>
+<p>تنتهي كل بطاقة باختبر نفسك (5 خيارات وإجابة واحدة صحيحة): تجيب، ثم تتحقق مباشرة من الإجابة والشرح أسفلها.</p>
+</div>
+<img alt="بطاقة 905: التمييز بين التهاب الغشاء المخاطي حول الغرسة والتهاب ما حول الغرسة" height="1685" loading="lazy" src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/b0aac44e-d79b-49da-8003-cfbe3af5d840/1797097214933_ar-f905-1a25e891.webp" width="1191"/>
+</div>
+</div>
+</section>
+<section style="background:#fff">
+<div class="ifj-wrap">
+<span class="ifj-eyebrow">نظرة إلى الداخل</span>
+<h2>صفحات حقيقية، <span class="ifj-hl">كما هي تمامًا</span></h2>
+<p class="ifj-lead">6 صفحات من أصل 115، كما تظهر عند الطباعة.</p>
+<div class="ifj-pgs ifj-reveal">
+<figure><img alt="بطاقة 106: قراءة مقاطع CBCT" height="1685" loading="lazy" src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/b0aac44e-d79b-49da-8003-cfbe3af5d840/1797097188622_ar-f106-7104f275.webp" width="1191"/><figcaption><b>قراءة مقطع ⁦CBCT⁩</b>106 · التقييم</figcaption></figure>
+<figure><img alt="بطاقة 308: المسافة من السن المجاورة والغرسة المجاورة" height="1685" loading="lazy" src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/b0aac44e-d79b-49da-8003-cfbe3af5d840/1797097194848_ar-f308-b14caa31.webp" width="1191"/><figcaption><b>⁦1.5 mm⁩ و3 ⁦mm⁩</b>308 · التخطيط</figcaption></figure>
+<figure><img alt="بطاقة 404: تسلسل الحفر والتحكم في الحرارة" height="1685" loading="lazy" src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/b0aac44e-d79b-49da-8003-cfbe3af5d840/1797097198284_ar-f404-f0bbd2ff.webp" width="1191"/><figcaption><b>تسلسل الحفر</b>404 · الجراحة</figcaption></figure>
+<figure><img alt="بطاقة 503: اختيار توقيت التحميل" height="1685" loading="lazy" src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/b0aac44e-d79b-49da-8003-cfbe3af5d840/1797097201515_ar-f503-27f30b6f.webp" width="1191"/><figcaption><b>توقيت التحميل</b>503 · الاندماج العظمي</figcaption></figure>
+<figure><img alt="بطاقة 705: المسافة من نقطة التماس إلى قمة العظم والحليمة بين السنية" height="1685" loading="lazy" src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/b0aac44e-d79b-49da-8003-cfbe3af5d840/1797097208345_ar-f705-3ed2f4b9.webp" width="1191"/><figcaption><b>قاعدة ⁦5 mm⁩</b>705 · الأنسجة الرخوة</figcaption></figure>
+<figure><img alt="بطاقة 801: تثبيت باللولب أم بالإسمنت؟" height="1685" loading="lazy" src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/b0aac44e-d79b-49da-8003-cfbe3af5d840/1797097211563_ar-f801-7c87b374.webp" width="1191"/><figcaption><b>باللولب أم بالإسمنت؟</b>801 · التعويضات</figcaption></figure>
+</div>
+</div>
+</section>
+<section>
+<div class="ifj-wrap">
+<span class="ifj-eyebrow">لمن هذه البطاقات؟</span>
+<h2>هل هذه البطاقات <span class="ifj-hl">مناسبة لك؟</span></h2>
+<div class="ifj-yesno ifj-reveal">
+<div class="ifj-yes"><h3>مناسبة لك إذا…</h3><ul>
+<li>كنت طبيب أسنان تدرس زراعة الأسنان، أو بدأت للتو في وضع غرساتك الأولى.</li>
+<li>كنت تستعد لتخصص أو امتحان في زراعة الأسنان، أو كنت طبيبًا مقيمًا.</li>
+<li>أردت أن تراجع مسافة أو عتبة أو مدة أو خطوات تصرف في ثوانٍ.</li>
+<li>كنت تفضّل رسمًا واضحًا وحالة سريرية على فصل طويل.</li>
+<li>أردت مرجعًا على هاتفك أو مطبوعًا في العيادة.</li>
+</ul></div>
+<div class="ifj-no"><h3>غير مناسبة لك إذا…</h3><ul>
+<li>كنت تبحث عن تدريب سريري: هذه البطاقات مادة للمراجعة، ولا تغني عن التدريب تحت الإشراف ولا عن تعليمات الاستخدام الخاصة بنظام الغرسات لديك.</li>
+<li>كنت تبحث عن دورة تمنح شهادة: لا نعد بذلك هنا.</li>
+<li>كنت تريد كتابًا ورقيًا: هذا ملف ⁦PDF⁩ قابل للطباعة.</li>
+</ul></div>
+</div>
+</div>
+</section>
+<section style="background:#fff">
+<div class="ifj-wrap">
+<span class="ifj-eyebrow">مع بطاقات زراعة الأسنان المصوّرة</span>
+<h2>هذا ما يتغيّر <span class="ifj-hl">في ممارستك اليومية</span></h2>
+<div class="ifj-live ifj-reveal">
+<div><div class="ifj-step">في التقييم</div><b>الفحوص المناسبة</b><p>ماذا تطلب، وماذا تقيس على ⁦CBCT⁩، وماذا تسجّل قبل التخطيط.</p></div>
+<div><div class="ifj-step">قبل الجراحة</div><b>تراجع بطاقة اليوم</b><p>المسافات، تسلسل الحفر، عزم الإدخال، تعليمات ما بعد الجراحة.</p></div>
+<div><div class="ifj-step">عند حدوث مضاعفة</div><b>خطوات التصرف</b><p>النزف، إصابة العصب، التهاب ما حول الغرسة: الخطوات بالترتيب.</p></div>
+<div><div class="ifj-step">عند المراجعة</div><b>الحالة، ثم اختبر نفسك</b><p>تغطي الحالة، وترتّب الخطوات بنفسك، ثم تختار من بين 5 خيارات.</p></div>
+</div>
+</div>
+</section>
+<section id="ifj-offer">
+<div class="ifj-wrap">
+<span class="ifj-eyebrow">عرض الإطلاق: خصم <bdi>{{savings}}</bdi></span>
+<h2>ينتهي عرض الإطلاق الليلة عند منتصف الليل:</h2>
+<div aria-live="off" class="ifj-timer"><div id="ifj-th">00<small>ساعة</small></div><div class="ifj-sep">:</div><div id="ifj-tm">00<small>دقيقة</small></div><div class="ifj-sep">:</div><div id="ifj-ts">00<small>ثانية</small></div></div>
+<div class="ifj-offer">
+<span class="ifj-ribbon">عرض الإطلاق</span>
+<h3>بطاقات زراعة الأسنان المصوّرة 100 · 10 وحدات و100 بطاقة سريرية + هدية: جدول الأرقام الأساسية</h3>
+<img alt="بطاقات زراعة الأسنان المصوّرة وهدية جدول الأرقام الأساسية" height="1254" loading="lazy" src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/b0aac44e-d79b-49da-8003-cfbe3af5d840/1797097218240_ar-paquete-5cf2cdad.webp" width="1254"/>
+<ul>
+<li>ملف ⁦PDF⁩ من 115 صفحة: الغلاف، طريقة الاستخدام، الفهرس، 10 فواصل للوحدات، 100 بطاقة</li>
+<li>10 وحدات: التقييم والتصوير قبل الزراعة · البنى التشريحية الخطرة · اختيار الغرسة والتخطيط · البروتوكول الجراحي · الاندماج العظمي والتحميل · الطعوم العظمية وGBR ورفع الجيب الفكي · الأنسجة الرخوة والجماليات · الدعامات والتعويضات · المضاعفات والتهاب ما حول الغرسة · المرضى ذوو الخطورة والمتابعة</li>
+<li>في كل بطاقة: الخلاصة، أرقام أساسية، رسم توضيحي، حالة سريرية مع خطوات التصرف، للحفظ، فخّ شائع، اختبر نفسك مع الإجابة</li>
+<li>المراجع مذكورة أسفل كل صفحة</li>
+<li class="ifj-b">هدية مع الشراء: جدول الأرقام الأساسية (كل أرقام البطاقات المئة مرتّبة حسب الوحدة)</li>
+</ul>
+<div class="ifj-price"><div class="ifj-from">السعر المعتاد: <s><bdi>{{original_price}}</bdi></s>، والآن فقط</div><div class="ifj-now"><bdi>{{price}}</bdi></div><div class="ifj-pay">💳 دفعة واحدة · بلا اشتراك</div></div>
+<a class="ifj-btn ifj-pulse" data-cta="offre" href="/checkout">أريد الوصول الآن</a>
+<div class="ifj-when"><b>بعد الدفع:</b> يصلك فورًا عبر البريد الإلكتروني ملف ⁦PDF⁩ من 115 صفحة وهديتك.</div>
+<p class="ifj-last">⏰ عرض الإطلاق ساري حتى منتصف الليل</p>
+</div>
+</div>
+</section>
+<section>
+<div class="ifj-wrap">
+<div class="ifj-guar ifj-reveal">
+<div class="ifj-seal"><b>7</b><span>أيام<br/>ضمان</span></div>
+<div><h3>ضمان استرداد المبلغ لمدة 7 أيام</h3><p>إذا لم يُفتح أحد الملفات، أو لم يكن المحتوى كما وصفناه، أخبرنا: نصلحه أو نعيد إليك المبلغ كاملًا.</p></div>
+</div>
+<a class="ifj-btn" data-cta="garantie" href="#ifj-offer">أريد الوصول الآن<span class="ifj-arrow">↓</span></a>
+</div>
+</section>
+<section id="ifj-faq" style="background:#fff">
+<div class="ifj-wrap">
+<span class="ifj-eyebrow">الأسئلة الشائعة</span>
+<h2>قبل أن تطلب</h2>
+<div class="ifj-faq">
+<details><summary>ما صيغة البطاقات؟</summary><div class="ifj-a">ملف ⁦PDF⁩ بحجم ⁦A4⁩ من 115 صفحة: بطاقة واحدة في كل صفحة، مع فهرس و10 فواصل للوحدات. اطبع ما تحتاجه بالألوان أو بالأبيض والأسود، أو تصفّحه على الهاتف أو الجهاز اللوحي.</div></details>
+<details><summary>كيف أستلمها؟</summary><div class="ifj-a">مباشرة بعد الدفع، عبر البريد الإلكتروني: ملف ⁦PDF⁩ كاملًا وهديتك، جاهزين للتنزيل فورًا.</div></details>
+<details><summary>على أي مصادر تعتمد البطاقات؟</summary><div class="ifj-a">على بيانات الإجماع في زراعة الأسنان (مؤتمرات الإجماع لـITI، ورشة العمل العالمية 2017، إرشادات ⁦EAO⁩ وغيرها) وعلى المراجعات المنهجية والدراسات السريرية؛ والمراجع مذكورة أسفل كل بطاقة. تسلسل الحفر وعزوم الدوران تختلف حسب النظام الذي تستخدمه: تعليمات الشركة المصنّعة هي المرجع دائمًا.</div></details>
+<details><summary>هل هذه دورة تدريبية؟</summary><div class="ifj-a">لا: إنها مادة للمراجعة والرجوع السريع. لا تغني عن التدريب السريري تحت الإشراف ولا عن فحص مريضك.</div></details>
+<details><summary>هل يمكنني طباعتها؟</summary><div class="ifj-a">نعم. كل بطاقة صفحة ⁦A4⁩ واحدة جاهزة للطباعة.</div></details>
+<details><summary>هل هو اشتراك؟</summary><div class="ifj-a">لا. تدفع مرة واحدة: <span><bdi>{{price}}</bdi></span>، بلا اشتراك. والملف يبقى لك.</div></details>
+<details><summary>ماذا لو لم تناسبني؟</summary><div class="ifj-a">لديك ضمان استرداد المبلغ لمدة 7 أيام. إذا لم يُفتح أحد الملفات، أو لم يكن المحتوى كما وصفناه، أخبرنا: نصلحه أو نعيد إليك المبلغ كاملًا.</div></details>
+</div>
+</div>
+</section>
+<section class="ifj-final">
+<div class="ifj-wrap ifj-narrow">
+<h2>زراعة الأسنان، <span style="color:var(--or)">في بطاقات مصوّرة</span></h2>
+<p>البطاقات المئة وهديتك الآن مقابل <b style="color:#fff"><bdi>{{price}}</bdi></b> فقط (السعر المعتاد: <s><bdi>{{original_price}}</bdi></s>). عرض الإطلاق ساري حتى منتصف الليل.</p>
+<a class="ifj-btn ifj-pulse" data-cta="final" href="#ifj-offer">أريد الوصول الآن<span class="ifj-arrow">↓</span></a>
+</div>
+</section>
+<footer>
+<div class="ifj-wrap">
+<p>© <span id="ifj-yr">2026</span> بطاقات زراعة الأسنان المصوّرة · مادة مراجعة لأطباء الأسنان: لا تغني عن التدريب السريري ولا عن فحص المريض ولا عن تعليمات الشركة المصنّعة.</p>
+</div>
+</footer>
+<div aria-hidden="true" class="ifj-sticky" id="ifj-sticky"><div class="ifj-p"><s><bdi>{{original_price}}</bdi></s><b><bdi>{{price}}</bdi></b></div><a data-cta="sticky" href="#ifj-offer" id="ifj-sticky-link" tabindex="-1">أريد الوصول الآن<span class="ifj-arrow">↓</span></a></div>
+</div>
+<script>
+(function(){
+var all=function(s,f){try{[].forEach.call(document.querySelectorAll(s),f);}catch(e){}};
+try{var d=new Date();var y=document.getElementById('ifj-yr');if(y)y.textContent=d.getFullYear();
+  var t=document.getElementById('ifj-today');if(t)t.textContent=d.getDate()+' '+['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'][d.getMonth()];}catch(e){}
+function tick(){try{var n=new Date(),m=new Date(n);m.setHours(24,0,0,0);var s=Math.max(0,Math.floor((m-n)/1000));
+  var h=Math.floor(s/3600),mi=Math.floor(s%3600/60),se=s%60,p=function(x){return ('0'+x).slice(-2);};
+  document.getElementById('ifj-th').firstChild.nodeValue=p(h);document.getElementById('ifj-tm').firstChild.nodeValue=p(mi);document.getElementById('ifj-ts').firstChild.nodeValue=p(se);}catch(e){}}
+tick();setInterval(tick,1000);
+try{if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ifj-in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+  all('.ifj-reveal',function(el){io.observe(el);});}else{all('.ifj-reveal',function(el){el.classList.add('ifj-in');});}}catch(e){all('.ifj-reveal',function(el){el.classList.add('ifj-in');});}
+setTimeout(function(){all('.ifj-reveal',function(el){el.classList.add('ifj-in');});},2500);
+try{var sticky=document.getElementById('ifj-sticky'),link=document.getElementById('ifj-sticky-link'),trig=document.getElementById('ifj-problem'),offer=document.getElementById('ifj-offer'),foot=document.querySelector('.ifj-root footer'),shown=null,tk=false;
+function vis(el){var r=el.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0;}
+function sync(){var show=trig.getBoundingClientRect().top<innerHeight&&!vis(offer)&&!vis(foot);if(show===shown)return;shown=show;sticky.classList.toggle('ifj-show',show);sticky.setAttribute('aria-hidden',show?'false':'true');link.tabIndex=show?0:-1;}
+addEventListener('scroll',function(){if(tk)return;tk=true;requestAnimationFrame(function(){tk=false;sync();});},{passive:true});addEventListener('resize',sync);sync();}catch(e){}
+})();
+</script>
